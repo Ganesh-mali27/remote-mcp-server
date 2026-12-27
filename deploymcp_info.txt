@@ -1,0 +1,16 @@
+The MCP server is deployed on FastMCP Gateway 
+
+
+M-2 
+Use Proxy server:- 
+
+
+from fastmcp import FastMCP
+
+mcp = FastMCP.as_proxy(
+    "use the link of fastmcp gateway that was deployed"
+    name="ENter a server proxy name"
+)
+
+if __name__=="__main.py__":
+    mcp.run()
