@@ -1,0 +1,13 @@
+{
+    "travel-expense-tracker": {
+      "command": "C:/Users/Lenovo/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/uv.exe",
+      "args": [
+        "--directory",
+        "S:/Shivanjal/Coding/My-Coding-Learnings/CampusX - MCP/MCP_Travel_Expense_Tracker",
+        "run",
+        "fastmcp",
+        "run",
+        "fastapi_2_fastmcp.py" 
+      ]
+    }
+}
